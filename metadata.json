@@ -1,0 +1,6 @@
+{
+  "name": "Drone Mission Planner",
+  "description": "Interactive ground control station (GCS) interface for UAV visual mission planning, featuring inclusion/exclusion geofencing, waypoint sequencing, live telemetry flight simulation, and automated pre-flight checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
