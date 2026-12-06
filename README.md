@@ -133,7 +133,7 @@ Mission Planner interface displaying flight telemetry, altitude, airspeed, batte
 
 Physical quadcopter prototype integrated with GPS and flight-control components for implementing the surveillance and restricted-area avoidance system.
 
-![image alt]([screenshots/drone-hardware.jpeg](https://github.com/Aditya28-Adi/Smart-Drone-Surveillance-System/blob/63e490eb7e7457b52382a8138bd6f5969256c829/Screenshots/Actual%20Drone%20Hardware.jpeg))
+![image alt](https://github.com/Aditya28-Adi/Smart-Drone-Surveillance-System/blob/4479b36a8a3e8b384440f0e499b66e0f1d1dc856/Screenshots/Actual%20Drone%20Hardware.jpeg)
 
 ## 🎥 Project Demonstration
 
