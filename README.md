@@ -121,7 +121,7 @@ The system follows a workflow involving geographical boundary configuration, GPS
 
 Mission Planner flight-plan interface showing geographical waypoints and polygonal boundary configuration for restricted-area monitoring.
 
-![Geofencing Flight Plan](screenshots/flight-plan.jpg)
+![image alt](https://github.com/Aditya28-Adi/Smart-Drone-Surveillance-System/blob/7b7514d90b0543dce5f843de6c03ea66da2ab128/Screenshots/Geofencing%20and%20Flight%20Plan%20Configuration.jpeg)
 
 ### 2. Drone Flight Monitoring
 
