@@ -143,7 +143,7 @@ Watch the project demonstration to see the physical drone prototype and its flig
 
 ## 🎥 Project Demonstration
 
-[▶️ Watch Drone Demonstration](https://github.com/Aditya28-Adi/Smart-Drone-Surveillance-System/blob/main/Screenshots/Drone-Demonstration.mp4)
+https://github.com/user-attachments/assets/7da5badb-c419-41aa-af38-40cd7f5acf96
 
 ## 🔬 Project Implementation
 
