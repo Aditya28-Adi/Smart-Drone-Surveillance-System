@@ -127,7 +127,7 @@ Mission Planner flight-plan interface showing geographical waypoints and polygon
 
 Mission Planner interface displaying flight telemetry, altitude, airspeed, battery information, and geographical flight-plan visualization.
 
-![Drone Flight Monitoring](screenshots/flight-monitoring.jpg)
+![image alt](https://github.com/Aditya28-Adi/Smart-Drone-Surveillance-System/blob/1119ad58c2588448e80e15a04aaf0e9d0af7c405/Screenshots/Mission%20Planner%20%E2%80%93%20Flight%20Monitoring.jpg)
 
 ### 3. Hardware Implementation
 
